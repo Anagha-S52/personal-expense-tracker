@@ -1,0 +1,8 @@
+# Personal expense data
+expenses.json
+expenses_backup_*.json
+archives/
+
+# Python cache files
+__pycache__/
+*.pyc
